@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yazz — Suppression de compte et de données</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f8f9fa;
+      color: #1a1a2e;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      padding: 48px 40px;
+    }
+    .logo {
+      font-size: 32px;
+      font-weight: 800;
+      color: #6C63FF;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      color: #1a1a2e;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 24px 0 12px;
+      color: #333;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+    .highlight {
+      background: #f0eeff;
+      border-left: 4px solid #6C63FF;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+    }
+    .highlight p {
+      color: #1a1a2e;
+      font-weight: 500;
+    }
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    .steps li {
+      counter-increment: step;
+      position: relative;
+      padding-left: 40px;
+      margin-bottom: 16px;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 28px;
+      height: 28px;
+      background: #6C63FF;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .email-box {
+      background: #f8f9fa;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      margin: 24px 0;
+    }
+    .email-box a {
+      color: #6C63FF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    .email-box a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 13.5px;
+    }
+    .data-table th, .data-table td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #eee;
+    }
+    .data-table th {
+      background: #f8f9fa;
+      font-weight: 600;
+      color: #333;
+    }
+    .badge-delete {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-keep {
+      background: #e0f2fe;
+      color: #075985;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">Yazz</div>
+    <h1>Suppression de compte et de données</h1>
+
+    <p>Conformément à la politique de Google Play et au Règlement Général sur la Protection des Données (RGPD), vous pouvez demander la suppression de votre compte Yazz et de toutes les données associées.</p>
+
+    <div class="highlight">
+      <p>⚠️ Cette action est <strong>irréversible</strong>. Une fois votre compte supprimé, toutes vos données seront définitivement effacées et vous ne pourrez plus accéder à votre compte Yazz.</p>
+    </div>
+
+    <h2>Procédure de suppression</h2>
+    <ol class="steps">
+      <li>Envoyez un e-mail à l’adresse indiquée ci-dessous depuis l’adresse e-mail associée à votre compte Yazz.</li>
+      <li>Mettez en objet : <strong>« Demande de suppression de compte Yazz »</strong>.</li>
+      <li>Dans le corps du message, confirmez : <strong>« Je demande la suppression complète de mon compte Yazz et de toutes mes données. »</strong></li>
+      <li>La suppression sera effectuée sous <strong>7 jours ouvrables</strong> maximum.</li>
+    </ol>
+
+    <div class="email-box">
+      <p style="margin-bottom:8px; color:#666;">Envoyez votre demande à :</p>
+      <a href="mailto:yazz.privacy@gmail.com">yazz.privacy@gmail.com</a>
+    </div>
+
+    <h2>Données supprimées et conservées</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Type de donnée</th>
+          <th>Statut</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Profil utilisateur (nom, e-mail, téléphone)</td>
+          <td><span class="badge-delete">Supprimé</span></td>
+        </tr>
+        <tr>
+          <td>Appareils liés (capteurs GPS)</td>
+          <td><span class="badge-delete">Supprimé</span></td>
+        </tr>
+        <tr>
+          <td>Historique de localisation</td>
+          <td><span class="badge-delete">Supprimé</span></td>
+        </tr>
+        <tr>
+          <td>Partages d’appareils</td>
+          <td><span class="badge-delete">Supprimé</span></td>
+        </tr>
+        <tr>
+          <td>Géorepères et alertes</td>
+          <td><span class="badge-delete">Supprimé</span></td>
+        </tr>
+        <tr>
+          <td>Données de paiement (facturation tierce)</td>
+          <td><span class="badge-keep">Conservé 12 mois</span></td>
+        </tr>
+        <tr>
+          <td>Logs anonymisés (Sentry)</td>
+          <td><span class="badge-keep">Conservés 30 jours</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="font-size:13px; color:#888;">Les données de paiement sont conservées 12 mois pour raisons légales et comptables. Les logs de crash anonymisés sont purgés automatiquement après 30 jours.</p>
+
+    <div class="footer">
+      <p>Développeur : titeb &mdash; Application Yazz</p>
+    </div>
+  </div>
+</body>
+</html>
